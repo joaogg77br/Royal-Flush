@@ -6,7 +6,8 @@
       "categoria": "Joker",
       "custo": "Nenhum (Gatilho Automático)",
       "efeito": "Ao tirar 1 no dado (ou sacar esta carta), o usuário sofre 10 de dano direto, ganha 2 pontos de Exaustão e fica sem Ações e Reações por 1 rodada.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 2,
@@ -14,7 +15,8 @@
       "categoria": "Brick",
       "custo": "Passivo (Debuff de Cena)",
       "efeito": "O usuário recebe a condição Condenado (+1 PE de custo em todas as habilidades) até o fim da cena.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 3,
@@ -22,7 +24,8 @@
       "categoria": "Brick",
       "custo": "Passivo (Debuff de Turno)",
       "efeito": "O usuário sofre a condição Lento (-3m de deslocamento) e desvantagem em testes de ataque por 1 rodada.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 4,
@@ -30,7 +33,8 @@
       "categoria": "Brick",
       "custo": "Passivo (Debuff de Turno)",
       "efeito": "O usuário fica com a condição Desprevenido (-3 na Defesa e Reflexos) até o início do seu próximo turno.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 5,
@@ -38,7 +42,8 @@
       "categoria": "Brick",
       "custo": "Passivo (Debuff de Cena)",
       "efeito": "O usuário recebe a condição Ofuscado por 1 cena, sofrendo desvantagem em testes de Percepção e Pontaria.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 6,
@@ -46,7 +51,8 @@
       "categoria": "Brick",
       "custo": "Anulação: 2 PE ou 5 PV",
       "efeito": "Debuff: O usuário sofre a condição Sofrendo (-5 em testes de Concentração) por 1 rodada. Aceitar o debuff recupera 2 PE. Pagar o custo anula o efeito e descarta a carta.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 7,
@@ -54,7 +60,8 @@
       "categoria": "Brick",
       "custo": "Anulação: 2 PE",
       "efeito": "Debuff: Seus ataques causam -2 de dano até o fim da cena. Aceitar o debuff recupera 2 PE. Pagar o custo anula o efeito e descarta a carta.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 8,
@@ -62,7 +69,8 @@
       "categoria": "Brick",
       "custo": "Anulação: 3 PE",
       "efeito": "Debuff: O usuário perde a Ação Bônus do seu próximo turno. Aceitar o debuff recupera 2 PE. Pagar o custo anula o efeito e descarta a carta.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 9,
@@ -70,7 +78,8 @@
       "categoria": "Brick",
       "custo": "Anulação: 2 PE",
       "efeito": "Debuff: Reduz sua Margem de Crítico em -2 por 1 cena. Aceitar o debuff recupera 2 PE. Pagar o custo anula o efeito e descarta a carta.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 10,
@@ -78,7 +87,8 @@
       "categoria": "Brick",
       "custo": "Anulação: 2 PE",
       "efeito": "Debuff: O usuário fica impossibilitado de realizar Reações no próximo turno. Aceitar o debuff recupera 2 PE. Pagar o custo anula o efeito e descarta a carta.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 11,
@@ -86,7 +96,8 @@
       "categoria": "Medium Cards",
       "custo": "Ação Bônus",
       "efeito": "O usuário troca de posição com uma criatura voluntária a até 9 metros de distância.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 12,
@@ -94,7 +105,8 @@
       "categoria": "Medium Cards",
       "custo": "Ação Bônus",
       "efeito": "Manifesta uma carta projétil que concede Cobertura Parcial (+2 de bônus na Defesa) até o início do próximo turno.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 13,
@@ -102,7 +114,8 @@
       "categoria": "Medium Cards",
       "custo": "Ação Livre",
       "efeito": "Analisa um inimigo a até 12m, revelando a Defesa exata e a quantidade de Pontos de Energia (PE) atuais do alvo.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 14,
@@ -110,7 +123,8 @@
       "categoria": "Medium Cards",
       "custo": "Ação Livre",
       "efeito": "Concede Vantagem no próximo teste de perícia realizado no mesmo turno.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 15,
@@ -118,7 +132,8 @@
       "categoria": "Medium Cards",
       "custo": "Reação",
       "efeito": "Concede +2 de bônus na Defesa de um aliado a até 9 metros contra um ataque iminente.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 16,
@@ -126,7 +141,8 @@
       "categoria": "Medium Cards",
       "custo": "Ação Bônus",
       "efeito": "Força um inimigo a realizar um teste de Vontade. Em caso de falha, o alvo recebe a condição Lento por 1 rodada.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 17,
@@ -134,7 +150,8 @@
       "categoria": "Medium Cards",
       "custo": "Ação Bônus",
       "efeito": "Reduz o alcance de feitiços e ataques à distância de um inimigo alvo a até 12m em 6 metros por 1 rodada.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 18,
@@ -142,7 +159,8 @@
       "categoria": "Medium Cards",
       "custo": "Ação Livre",
       "efeito": "Recupera 1 Reação que já tenha sido gasta nesta mesma rodada.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 19,
@@ -150,7 +168,8 @@
       "categoria": "Medium Cards",
       "custo": "Ação Comum",
       "efeito": "Cria uma área de camuflagem leve em um raio de 3 metros ao redor do usuário por 1 cena.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 20,
@@ -158,15 +177,17 @@
       "categoria": "Medium Cards",
       "custo": "Ação Livre",
       "efeito": "Permite guardar 1 carta da mão atual para ser utilizada no próximo turno sem ocupar o limite da jogada.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 21,
-      "nome": "Pacto de Sangue",
+      "nome": "Pote da Ganância",
       "categoria": "Sacrifice",
-      "custo": "Sacrifício: 10 PV",
-      "efeito": "Perde 10 PV para sacar 2 cartas extras imediatamente e adicionar +1d8 de dano amaldiçoado no próximo ataque.",
-      "imagem": ""
+      "custo": "Sacrifício: 4 PV",
+      "efeito": "Perde 4 PV para sacar 2 cartas extras imediatamente e adicionar +1d8 de dano amaldiçoado no próximo ataque.",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0lxD1zfP4wwV_W0a3N2nJJnR4Ev_lEgsBWw7Kp6nhbw&s=10",
+      "naipe": "Copas"
     },
     {
       "numero": 22,
@@ -174,7 +195,8 @@
       "categoria": "Sacrifice",
       "custo": "4 PE + Deslocamento -3m",
       "efeito": "Paga 4 PE e reduz seu deslocamento em 3m por 1 rodada para criar uma barreira com 20 PV temporários.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 23,
@@ -182,7 +204,8 @@
       "categoria": "Sacrifice",
       "custo": "1 Ponto de Exaustão ao fim do combate",
       "efeito": "Cura 4d10 PV de si mesmo ou de um aliado a até 6 metros.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 24,
@@ -190,7 +213,8 @@
       "categoria": "Sacrifice",
       "custo": "Sacrifício: 5 PV",
       "efeito": "Realiza um ataque que causa 3d10 de dano amaldiçoado perfurante e permite sacar 1 carta imediatamente.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 25,
@@ -198,7 +222,8 @@
       "categoria": "Sacrifice",
       "custo": "Condição: Condenado por 2 rodadas",
       "efeito": "Fica Condenado (+2 PE em habilidades) por 2 rodadas para dobrar a quantidade de cartas sacadas no turno.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 26,
@@ -206,7 +231,8 @@
       "categoria": "Sacrifice",
       "custo": "3 PE (Ao sofrer dano)",
       "efeito": "Reação: Reflete 2d8 de dano amaldiçoado de volta ao atacante e saca 1 carta.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Copas"
     },
     {
       "numero": 27,
@@ -214,7 +240,8 @@
       "categoria": "Sacrifice",
       "custo": "4 PE + 1 Reação",
       "efeito": "Consome sua Reação da rodada e paga 4 PE para realizar 1 ataque físico adicional como Ação Livre neste turno.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 28,
@@ -222,7 +249,8 @@
       "categoria": "Sacrifice",
       "custo": "Sacrifício: 8 PV",
       "efeito": "Ganha +4 na Defesa por 1 rodada; inimigos que atingirem o usuário em alcance corpo a corpo sofrem 2d6 de dano.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 29,
@@ -230,7 +258,8 @@
       "categoria": "Sacrifice",
       "custo": "3 PE + Sacrifício: 5 PV",
       "efeito": "Aplica desvantagem no próximo Teste de Resistência de um inimigo alvo e permite sacar 1 carta.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 30,
@@ -238,7 +267,8 @@
       "categoria": "Sacrifice",
       "custo": "Metade dos PE atuais (mínimo 4 PE)",
       "efeito": "Remove todas as condições fracas e médias ativas no usuário e saca 2 cartas.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 31,
@@ -246,7 +276,8 @@
       "categoria": "Hope",
       "custo": "Ação Comum",
       "efeito": "Ataque amaldiçoado de corte que causa 4d8 de dano e aplica a condição Sangramento (1d6 de dano por turno).",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 32,
@@ -254,7 +285,8 @@
       "categoria": "Hope",
       "custo": "Ação Comum",
       "efeito": "Causa 3d10 de dano impactante em uma área de 3 metros e empurra todos os alvos afetados em 3 metros.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 33,
@@ -262,7 +294,8 @@
       "categoria": "Hope",
       "custo": "Ação Comum",
       "efeito": "Projéteis de luz causam 4d6 de dano perfurante e reduzem a Defesa do alvo em -2 por 1 rodada.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 34,
@@ -270,7 +303,8 @@
       "categoria": "Hope",
       "custo": "Ação Comum",
       "efeito": "Golpe físico pesado que causa 5d8 de dano amaldiçoado e deixa o alvo Desprevenido até o fim do turno.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 35,
@@ -278,7 +312,8 @@
       "categoria": "Hope",
       "custo": "Ação Comum",
       "efeito": "Causa 3d8 de dano amaldiçoado e inflige a condição Imobilizado (Fortitude reduz o dano à metade e evita imobilização).",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 36,
@@ -286,7 +321,8 @@
       "categoria": "Hope",
       "custo": "Ação Comum",
       "efeito": "Causa 3d6 de dano amaldiçoado e aplica a condição Condenado (+2 PE de custo no alvo por 1 rodada).",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 37,
@@ -294,7 +330,8 @@
       "categoria": "Hope",
       "custo": "Ação Comum",
       "efeito": "Causa 4d10 de dano amaldiçoado em alvo único e deixa o alvo Desorientado por 1 rodada.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 38,
@@ -302,7 +339,8 @@
       "categoria": "Hope",
       "custo": "Ação Comum",
       "efeito": "Causa 3d8 de dano amaldiçoado em alvo único e inflige a condição Ofuscado por 1 cena.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 39,
@@ -310,7 +348,8 @@
       "categoria": "Hope",
       "custo": "Ação Comum",
       "efeito": "Causa 4d8 de dano perfurante e ignora até 5 pontos de Redução de Dano (RD) do alvo.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Ouros"
     },
     {
       "numero": 40,
@@ -318,7 +357,8 @@
       "categoria": "Hope",
       "custo": "Ação Comum",
       "efeito": "Causa 5d10 de dano de energia amaldiçoada em um raio de 6 metros ao redor do usuário.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 41,
@@ -326,7 +366,8 @@
       "categoria": "Silver Bullet",
       "custo": "2 PE (Feitiço Nível 1)",
       "efeito": "Dispara uma carta explosiva que causa 2d8 de dano amaldiçoado em um alvo a até 12 metros.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 42,
@@ -334,7 +375,8 @@
       "categoria": "Silver Bullet",
       "custo": "2 PE (Feitiço Nível 1)",
       "efeito": "Dispara lâminas rápidas que causam 3d6 de dano perfurante em alcance de até 18 metros.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 43,
@@ -342,7 +384,8 @@
       "categoria": "Silver Bullet",
       "custo": "2 PE (Feitiço Nível 1)",
       "efeito": "Causa 3d8 de dano perfurante amaldiçoado em alvo único a até 15 metros.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 44,
@@ -350,7 +393,8 @@
       "categoria": "Silver Bullet",
       "custo": "4 PE (Feitiço Nível 2)",
       "efeito": "Libera uma rajada de energia amaldiçoada que causa 4d8 de dano em um alvo a até 15 metros.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 45,
@@ -358,7 +402,8 @@
       "categoria": "Silver Bullet",
       "custo": "4 PE (Feitiço Nível 2)",
       "efeito": "Corta o ar em uma linha de 9 metros, causando 5d8 de dano cortante a todos os alvos no caminho.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 46,
@@ -366,7 +411,8 @@
       "categoria": "Silver Bullet",
       "custo": "4 PE (Feitiço Nível 2)",
       "efeito": "Detona uma área de 4,5 metros de raio, causando 6d6 de dano de impacto.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 47,
@@ -374,7 +420,8 @@
       "categoria": "Silver Bullet",
       "custo": "8 PE (Feitiço Nível 3)",
       "efeito": "Executa um ataque devastador em alvo único que causa 8d8 de dano cortante amaldiçoado.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 48,
@@ -382,7 +429,8 @@
       "categoria": "Silver Bullet",
       "custo": "8 PE (Feitiço Nível 3)",
       "efeito": "Dispara uma tempestade de cartas afiadas em um cone de 9 metros, causando 7d10 de dano cortante.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 49,
@@ -390,7 +438,8 @@
       "categoria": "Silver Bullet",
       "custo": "8 PE (Feitiço Nível 3)",
       "efeito": "Causa 9d6 de dano de impacto amaldiçoado em uma área esférica de 6 metros de raio.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 50,
@@ -398,7 +447,8 @@
       "categoria": "Silver Bullet",
       "custo": "12 PE (Feitiço Nível 4)",
       "efeito": "Materializa uma lança de energia pura que perfura o alvo causando 10d8 de dano perfurante a até 24 metros.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 51,
@@ -406,7 +456,8 @@
       "categoria": "Silver Bullet",
       "custo": "12 PE (Feitiço Nível 4)",
       "efeito": "Faz chover cartas metálicas amaldiçoadas em uma área de 9 metros, causando 12d6 de dano de corte.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 52,
@@ -414,7 +465,8 @@
       "categoria": "Silver Bullet",
       "custo": "12 PE (Feitiço Nível 4)",
       "efeito": "Dispara um raio concentrado que causa 11d10 de dano amaldiçoado com Margem de Crítico expandida para 18.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Paus"
     },
     {
       "numero": 53,
@@ -422,7 +474,8 @@
       "categoria": "Silver Bullet",
       "custo": "16 PE (Feitiço Nível 5)",
       "efeito": "Cria uma explosão maciça de cartas amaldiçoadas em uma área de 12 metros de raio, causando 14d10 de dano.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 54,
@@ -430,7 +483,8 @@
       "categoria": "Silver Bullet",
       "custo": "16 PE (Feitiço Nível 5)",
       "efeito": "Concentra toda a energia da prata em um único feixe que causa 16d8 de dano amaldiçoado em alvo único a até 30m.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 55,
@@ -438,7 +492,8 @@
       "categoria": "Silver Bullet",
       "custo": "20 PE (Feitiço Supremo)",
       "efeito": "Dispara uma onda devastadora de lâminas de energia em linha reta de 18 metros, causando 18d10 de dano amaldiçoado.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     },
     {
       "numero": 56,
@@ -446,7 +501,8 @@
       "categoria": "Joker",
       "custo": "Nenhum (Gatilho de Sorte)",
       "efeito": "Ao tirar 56 no dado (or sacar esta carta): O inimigo alvo sofre o DOBRO de todo o dano recebido até o final do turno, e fica imediatamente Incapacitado e sem Reações por 1 rodada.",
-      "imagem": ""
+      "imagem": "",
+      "naipe": "Espadas"
     }
   ]
 }

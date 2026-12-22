@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Pote da Ganância</title>
+  <desc id="desc">Um pote escuro transbordando moedas douradas e energia vermelha.</desc>
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#6e261c"/><stop offset="1" stop-color="#160e13"/></radialGradient>
+    <linearGradient id="clay" x2=".85" y2="1"><stop stop-color="#e8a33d"/><stop offset=".35" stop-color="#9c421e"/><stop offset="1" stop-color="#32171b"/></linearGradient>
+    <linearGradient id="gold" x2=".2" y2="1"><stop stop-color="#fff0a0"/><stop offset=".45" stop-color="#f4b92e"/><stop offset="1" stop-color="#a85a13"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <path d="M90 315Q320 385 550 315" fill="none" stroke="#e25726" stroke-opacity=".35" stroke-width="3"/>
+  <g fill="url(#gold)" stroke="#713710" stroke-width="5">
+    <ellipse cx="208" cy="205" rx="47" ry="17"/><ellipse cx="267" cy="177" rx="48" ry="18"/><ellipse cx="329" cy="190" rx="49" ry="18"/><ellipse cx="389" cy="169" rx="48" ry="18"/><ellipse cx="438" cy="205" rx="46" ry="17"/>
+    <ellipse cx="238" cy="230" rx="48" ry="17"/><ellipse cx="300" cy="216" rx="51" ry="18"/><ellipse cx="360" cy="224" rx="48" ry="17"/><ellipse cx="407" cy="238" rx="44" ry="16"/>
+  </g>
+  <g fill="#ffd95b" opacity=".9"><circle cx="150" cy="133" r="8"/><circle cx="480" cy="125" r="6"/><circle cx="510" cy="256" r="5"/><circle cx="132" cy="250" r="5"/></g>
+  <path d="M174 224Q191 196 214 220Q230 243 252 221Q272 200 294 222Q318 246 340 220Q361 198 383 222Q405 243 428 218L450 240L426 329Q320 373 214 329Z" fill="url(#clay)" stroke="#f0b14e" stroke-width="8"/>
+  <ellipse cx="312" cy="235" rx="139" ry="35" fill="#261319" stroke="#ffc452" stroke-width="9"/>
+  <ellipse cx="312" cy="232" rx="117" ry="22" fill="#9c551a"/>
+  <path d="M210 278Q312 314 414 278M222 312Q312 340 402 312" fill="none" stroke="#f1ad42" stroke-opacity=".8" stroke-width="8"/>
+  <path d="M180 173Q150 116 194 83M441 167Q493 113 456 74M304 161Q281 111 315 68" fill="none" stroke="#fa5531" stroke-width="8" stroke-linecap="round" filter="url(#glow)"/>
+</svg>
