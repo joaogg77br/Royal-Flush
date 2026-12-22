@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Royal Flush — um universo de cartas extraordinárias está prestes a ser revelado.">
   <title>Royal Flush — Cartas de outro reino</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <header class="topbar wrap">
@@ -28,82 +28,6 @@
   </main>
   <footer class="footer wrap"><a class="brand" href="#colecao"><span>ROYAL FLUSH</span></a><span>© 2025 ROYAL FLUSH</span></footer>
   <dialog class="card-modal" id="card-modal" aria-label="Carta ampliada"><button class="modal-close" type="button" aria-label="Fechar carta">×</button><article class="modal-card"></article></dialog>
-  <script>
-    const menu = document.querySelector('.menu-toggle');
-    const nav = document.querySelector('.topbar nav');
-    menu.addEventListener('click', () => {
-      const open = menu.getAttribute('aria-expanded') === 'true';
-      menu.setAttribute('aria-expanded', String(!open));
-      nav.classList.toggle('is-open', !open);
-    });
-
-    const grid = document.querySelector('#ability-grid');
-    const search = document.querySelector('#card-search');
-    const filter = document.querySelector('#category-filter');
-    const status = document.querySelector('#catalog-status');
-    const categoryMeta = {
-      Joker: { label: 'Coringa', suit: '✦', color: 'gold' },
-      Brick: { label: 'Brick', suit: '♠', color: 'brick' },
-      'Medium Cards': { label: 'Cartas médias', suit: '♣', color: 'medium' },
-      Sacrifice: { label: 'Sacrifício', suit: '♥', color: 'sacrifice' },
-      Hope: { label: 'Esperança', suit: '♦', color: 'hope' },
-      'Silver Bullet': { label: 'Bala de prata', suit: '✧', color: 'silver' }
-    };
-    let abilities = [];
-    function renderAbilities() {
-      const query = search.value.trim().toLocaleLowerCase('pt-BR');
-      const category = filter.value;
-      const visible = abilities.filter(card =>
-        (category === 'todas' || card.categoria === category) &&
-        `${card.nome} ${card.efeito} ${card.custo}`.toLocaleLowerCase('pt-BR').includes(query)
-      );
-      grid.innerHTML = visible.length ? visible.map(card => {
-        const meta = categoryMeta[card.categoria] || { label: card.categoria, suit: '✦', color: 'gold' };
-        const safe = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-        const ranks = ['A','2','3','4','5','6','7','8','9','0','J','Q','K'];
-        const suits = ['S','H','D','C'];
-        const imageCode = ranks[(Number(card.numero || 1) - 1) % 13] + suits[Math.floor((Number(card.numero || 1) - 1) / 13) % 4];
-        return `<button class="ability-card ${meta.color}" type="button" data-card-number="${safe(card.numero)}" aria-label="Ver carta ${safe(card.nome)}"><span class="card-frame"><span class="ability-top"><span class="ability-name">${safe(card.nome)}</span><span class="ability-number">${String(card.numero).padStart(2, '0')}</span></span><span class="ability-category">${meta.label}</span><img class="card-art-image" src="https://www.deckofcardsapi.com/static/img/${imageCode}.png" alt="Carta de baralho ${imageCode}" loading="lazy"><span class="ability-effect">${safe(card.efeito)}</span><span class="ability-cost"><span>CUSTO</span><b>${safe(card.custo)}</b></span></span></button>`;
-      }).join('') : '<div class="empty-state">Nenhuma carta encontrada. Tente outro nome ou categoria.</div>';
-      document.querySelector('#card-count').textContent = `${visible.length} ${visible.length === 1 ? 'habilidade' : 'habilidades'}`;
-      status.textContent = `Exibindo ${visible.length} de ${abilities.length} cartas.`;
-    }
-    Promise.all([fetch('./royal-flush-habilidades.json').then(response => {
-      if (!response.ok) throw new Error('Não foi possível carregar o arquivo de cartas.');
-      return response.json();
-    })]).then(([data]) => {
-      abilities = data.habilidades || [];
-      [...new Set(abilities.map(card => card.categoria))].forEach(category => {
-        const option = document.createElement('option');
-        option.value = category;
-        option.textContent = categoryMeta[category]?.label || category;
-        filter.append(option);
-      });
-      renderAbilities();
-    }).catch(() => {
-      grid.innerHTML = '<div class="empty-state">Não foi possível carregar as cartas. Abra esta pasta por um servidor local para acessar o catálogo.</div>';
-    });
-    search.addEventListener('input', renderAbilities);
-    filter.addEventListener('change', renderAbilities);
-    const modal = document.querySelector('#card-modal');
-    function openCard(card) {
-      const meta = categoryMeta[card.categoria] || { label: card.categoria, suit: '✦', color: 'gold' };
-      const safe = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-      modal.querySelector('.modal-card').className = `modal-card ability-card ${meta.color}`;
-      const ranks = ['A','2','3','4','5','6','7','8','9','0','J','Q','K'];
-      const suits = ['S','H','D','C'];
-      const imageCode = ranks[(Number(card.numero || 1) - 1) % 13] + suits[Math.floor((Number(card.numero || 1) - 1) / 13) % 4];
-      modal.querySelector('.modal-card').innerHTML = `<div class="modal-card-inner"><div class="ability-top"><span class="ability-name">${safe(card.nome)}</span><span class="ability-number">${String(card.numero).padStart(2, '0')}</span></div><span class="ability-category">${meta.label}</span><img class="modal-art-image" src="https://www.deckofcardsapi.com/static/img/${imageCode}.png" alt="Carta de baralho ${imageCode}"><span class="modal-type">Habilidade</span><p class="ability-effect">${safe(card.efeito)}</p><div class="ability-cost"><span>CUSTO</span><b>${safe(card.custo)}</b></div></div>`;
-      modal.showModal();
-    }
-    grid.addEventListener('click', event => {
-      const button = event.target.closest('[data-card-number]');
-      if (!button) return;
-      const card = abilities.find(item => String(item.numero) === button.dataset.cardNumber);
-      if (card) openCard(card);
-    });
-    modal.querySelector('.modal-close').addEventListener('click', () => modal.close());
-    modal.addEventListener('click', event => { if (event.target === modal) modal.close(); });
-  </script>
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>

@@ -1,8 +1,13 @@
 {
-  "name": "royal-flush-placeholder",
+  "name": "royal-flush",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "node server.js"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
   }
 }
